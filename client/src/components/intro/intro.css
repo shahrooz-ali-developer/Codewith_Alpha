@@ -1,0 +1,157 @@
+#intro {
+  height: calc(100vh - 4rem);
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+.bvideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  filter: blur(3px);
+  /* behind everything */
+}
+/* Background Image */
+.background {
+  position: absolute;
+  z-index: -1;
+  top: 2rem;
+  right: -1rem;
+  object-fit: cover;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  height: 75vh;
+  padding-right: 2rem;
+  margin-right: 2rem;
+  width: auto;
+  border: 2px solid rgba(255, 247, 174, 1);
+  box-shadow: rgba(0, 0, 0, 0.5);
+  border-radius: 500px;
+ 
+}
+
+/* Intro Content */
+.introcontent {
+  position: relative;
+  z-index: 1;
+  color: white;
+  height: 100vh;
+  width: 100%;
+  padding: 2rem;
+  font-size: 3rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.hello {
+  font-size: 1.75rem;
+  font-weight: 100;
+  color: white;
+}
+
+.introname {
+  color: yellow;
+}
+
+.intropara {
+  font-size: medium;
+  font-weight: 100;
+  margin-top: 0.5rem;
+}
+
+.btn {
+  background-color: white;
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.btnimg {
+  object-fit: cover;
+  margin-left: 0.5rem;
+  height: 1rem;
+}
+
+/* ---------- 📱 Mobile (≤600px) ---------- */
+@media screen and (max-width: 600px) {
+  #intro {
+    height: auto;
+    padding: 1rem;
+  }
+
+  .background {
+    top: 0;
+    right: 0;
+    height: 60vh;
+    width: 100%;
+    opacity: 0.3;
+  }
+
+.background {
+ border: none;
+ 
+}
+
+  .introcontent {
+    font-size: 1.6rem;
+    height: auto;
+    padding: 1rem;
+    text-align: center;
+    align-items: center;
+  }
+
+  .hello {
+    font-size: 1.2rem;
+  }
+
+  .intropara {
+    font-size: 0.9rem;
+    max-width: 90%;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 0.4rem 1rem;
+  }
+
+  .btnimg {
+    height: 0.8rem;
+  }
+}
+
+/* ---------- 💻 Tablet (601px–1024px) ---------- */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .introcontent {
+    font-size: 2.3rem;
+    padding: 2rem;
+  }
+  .background {
+ border: none;
+ 
+}
+
+  .hello {
+    font-size: 1.4rem;
+
+  }
+
+  .intropara {
+    font-size: 1rem;
+  }
+}
+
+

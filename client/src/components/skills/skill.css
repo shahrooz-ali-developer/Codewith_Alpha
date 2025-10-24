@@ -1,0 +1,170 @@
+/* 🔹 Section Base Styling */
+#skills {
+  overflow: hidden;
+  max-width: 65rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 0 auto;
+  color: white;
+  padding: 2rem 1rem;
+}
+
+/* 🔹 Heading */
+.heading {
+  font-size: 4rem;
+  font-weight: 600;
+  padding-top: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+/* 🔹 Paragraph */
+.para {
+  font-size: 1rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  max-width: 50rem;
+  font-weight: 400;
+  padding: 0 2rem;
+  line-height: 1.6rem;
+}
+
+/* 🔹 Skill Bars Container */
+.skilbars {
+  margin: 2rem auto;
+  width: 100%;
+  max-width: 80%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* 🔹 Single Skill Bar */
+.skillbar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1rem 0;
+  padding: 1rem 1.5rem;
+  border-radius: 0.75rem;
+  background: rgb(50, 50, 50);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skillbar:hover {
+  transform: scale(1.02);
+  background: rgb(60, 60, 60);
+}
+
+/* 🔹 Skill Icon */
+.uidesignimg {
+  height: 3rem;
+  width: 3rem;
+  object-fit: contain;
+}
+
+/* 🔹 Skill Text */
+.skilltext {
+  font-size: 1rem;
+  padding-left: 0.5rem;
+}
+
+.skilltext h1 {
+  margin-bottom: 0.3rem;
+  font-size: 1.3rem;
+  color: yellow;
+}
+
+/* ======================================================
+   📱 Mobile Devices (≤600px)
+====================================================== */
+@media screen and (max-width: 600px) {
+  #skills {
+    padding: 1rem;
+  }
+
+  .heading {
+    font-size: 2.3rem;
+    font-weight: 500;
+    padding-top: 1rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .para {
+    font-size: 0.9rem;
+    line-height: 1.3rem;
+    padding: 0 1rem;
+  }
+
+  .skilbars {
+    max-width: 100%;
+    gap: 0.8rem;
+  }
+
+  .skillbar {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+
+  .uidesignimg {
+    height: 2.2rem;
+    width: 2.2rem;
+  }
+
+  .skilltext {
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  .skilltext h1 {
+    font-size: 1.1rem;
+  }
+}
+
+/* ======================================================
+   💻 Tablets (601px–1024px)
+====================================================== */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .heading {
+    font-size: 3rem;
+  }
+
+  .para {
+    font-size: 1rem;
+    padding: 0 2rem;
+  }
+
+  .skillbar {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .uidesignimg {
+    height: 2.5rem;
+    width: 2.5rem;
+  }
+
+  .skilltext {
+    font-size: 0.95rem;
+  }
+
+  .skilltext h1 {
+    font-size: 1.2rem;
+  }
+}
+
+
+/* for animation */
+/* fade up animation  */
+/* make transforms work on a span */
+/* Animation Class (outside media queries!) */
+/* ✅ fade-up animation that plays on scroll */
+
+
+
