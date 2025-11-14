@@ -31,6 +31,11 @@ const NavBar = () => {
           Projects
         </Link>
 
+         <a href="/shahrooz_cv.pdf" download className="menuitem">
+  Download CV
+</a>
+
+
         {/* Mobile contact button */}
         <Link
           to="contact"

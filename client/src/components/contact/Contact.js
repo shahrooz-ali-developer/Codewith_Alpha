@@ -11,21 +11,21 @@ const Contact = () => {
   const [email,setEmail] =useState("");
   const [msg,setMsg] =useState("");
 
-  const handleSubmit = (e) => {
+ const handleSubmit = (e) => {
   e.preventDefault();
+
+  const API_BASE = process.env.REACT_APP_API_BASE || "http://localhost:5000";
+
   axios
-    .post('http://localhost:5000/contact', { name, email, msg })
+    .post(`${API_BASE}/contact`, { name, email, msg })
     .then((result) => {
       console.log("✅ Message sent:", result.data);
-      // 🔹 Clear input fields after submit
       setName("");
       setEmail("");
       setMsg("");
-      
     })
     .catch((err) => console.error("Error:", err));
 };
-
 
 
   return (
